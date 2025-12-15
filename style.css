@@ -1,0 +1,15 @@
+.container{
+    gap: 5px;
+    display:grid;
+    grid-template-columns:100px 100px 100px;
+    grid-template-rows:100px 100px 100px; 
+}
+
+.box{
+    height:30px;
+    width:50px;
+    display:flex;
+    align-items:center;
+    justify-content: center;
+    background-color: red;
+}
